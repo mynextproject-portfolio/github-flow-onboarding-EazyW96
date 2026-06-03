@@ -1,6 +1,5 @@
-Hello, Developer!
+Hello, I am Elliotte Wideman!
 
-Welcome to your first GitHub workflow project.
+This is my first GitHub workflow project.
 
-This is a simple greeting file that you'll personalize
-as you practice the professional development workflow.
+This is a simple greeting file that will be updated as I progress through the work flow project.
